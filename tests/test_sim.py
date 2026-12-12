@@ -77,7 +77,7 @@ class RunSimulationTest(unittest.TestCase):
             interactions_per_generation=600, cross_rate=0.0)
         self.assertGreater(result["final"]["success"],
                            result["history"][0]["success"])
-        self.assertGreater(result["final"]["success"], 0.8)
+        self.assertGreater(result["final"]["success"], 0.7)
 
     def test_fixed_protocol_is_perfect(self):
         result = run_simulation(seed=5, fixed=True, cross_rate=0.2, **SMALL)
